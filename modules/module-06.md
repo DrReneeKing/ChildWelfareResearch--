@@ -14,6 +14,7 @@ Apply trauma-informed principles to child welfare practice; explain the legal re
 
 - One Pager: Introduction to Data Science (review/deepen Week 7's framework introduction)
 - **Data Science Activity #1:** identifying a research topic, research questions, and variables — the first concrete step toward the semester capstone project
+- **DSSWE Module 4 — R Basics for Data Science:** work through the [DSSWE Module 4 — R Basics for Data Science](../lms-pages/dssw-module-4-r-basics.md) lesson, using the [GCBS Practice Dataset v2.1 (Student)](../resources/GCBS_Practice_Dataset_v2_1_Student.xlsx). First hands-on R practice of the semester — import, inspect, and a labelled-category conversion exercise. Completion-based, 0% of course grade.
 
 ## Week 14 (10/30/26) — Trauma-Informed Approaches & Legal Response
 
@@ -40,11 +41,13 @@ Apply trauma-informed principles to child welfare practice; explain the legal re
 | Assignment | Due | Worth |
 |---|---|---|
 | Data Science Activity #1 (Research Topic, Questions, Variables) | 10/28/26 | Part of Data Science Project (20% combined) |
+| DSSWE Module 4 — R Basics for Data Science | 10/28/26 | 0% — completion-based, not weighted into another category |
 | Concept Map: Trauma-Informed Approaches / Legal Response / Family Rights | ~10/30/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 
 ## Checklist
 
 - [ ] Complete Data Science Activity #1 — commit to a research topic for the capstone
+- [ ] Complete the DSSWE Module 4 — R Basics for Data Science lesson and mastery check
 - [ ] Complete the trauma-informed/legal response concept map
 - [ ] Re-read your own Case Study submission and check its foster-care/disposition answers against the *Kenny A.* practice standards revisited this week
 - [ ] Data Science Methodology readiness: already addressed via the Module 03 Data Science Readiness Check — no new action needed here

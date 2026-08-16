@@ -4,7 +4,7 @@
 
 ## Overview
 
-This is the busiest data-science stretch of the semester: three DSSWE modules (Tools, R Basics, Data Wrangling) compress into two class weeks, running alongside content on aging out of care and the foster/kinship/permanency system. Students move from "no coding" to actually opening RStudio and running real code on real child welfare data for the first time.
+This is the busiest data-science stretch of the semester: two DSSWE modules (Tools, Data Wrangling) compress into two class weeks, building directly on the R Basics foundation from Module 06, and running alongside content on aging out of care and the foster/kinship/permanency system. Students move from Module 06's first guided R practice to real, sustained hands-on wrangling — opening RStudio and running code on real child welfare data at project scale for the first time.
 
 ## Learning Outcome
 
@@ -20,7 +20,7 @@ Describe the transition experience for youth aging out of care and the permanenc
 - Kinship foster care: placing children with relatives rather than non-relative foster families
 - Permanency planning: the legal and practice process for achieving a stable, permanent placement
 - Foster and adoptive parents: recruitment, support, and challenges
-- **Data Science Activities #2–#4:** creating a data science project in R using child welfare data (the GCBS practice dataset — see `resources/datasets.md`); annotating R script code; importing data into RStudio. See [Working Directory & Projects](../resources/r-rstudio-reference-guide.html#directory) and [Writing & Running a Script](../resources/r-rstudio-reference-guide.html#script) in the reference guide.
+- **Data Science Activities #2–#4:** creating a data science project in R using child welfare data (the GCBS practice dataset — see `resources/datasets.md`); annotating R script code; applying the import skills from Module 06's [R Basics lesson](../lms-pages/dssw-module-4-r-basics.md) to set up this project's own data import. See [Working Directory & Projects](../resources/r-rstudio-reference-guide.html#directory) and [Writing & Running a Script](../resources/r-rstudio-reference-guide.html#script) in the reference guide.
 
 ## Week 18 (11/16/26, asynchronous) — DSSWE Modules 5–7 Continued
 
@@ -55,4 +55,4 @@ Comp 7 (Assess) via permanency-planning case analysis; this module is also where
 
 ## Data Science Tie-In
 
-This is the heart of the semester's data-science skill-building, compressed into a short window by design (per the DSSWE curriculum sequence) so students hit R basics, wrangling, and an early visualization back-to-back while momentum is high. Consistent with lessons learned from prior DSSWE cohorts: if students are going to feel overwhelmed, it's here — budget extra office-hours time and point students to the GCBS practice dataset (not the restricted AFCARS data) for this hands-on stretch, saving the real federal data for the Module 09 capstone.
+This is the heart of the semester's data-science skill-building, compressed into a short window by design (per the DSSWE curriculum sequence) so students hit wrangling and an early visualization back-to-back while momentum is high, building on the R basics practice from Module 06. Consistent with lessons learned from prior DSSWE cohorts: if students are going to feel overwhelmed, it's here — budget extra office-hours time and point students to the GCBS practice dataset (not the restricted AFCARS data) for this hands-on stretch, saving the real federal data for the Module 09 capstone.
