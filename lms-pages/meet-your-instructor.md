@@ -10,8 +10,8 @@ My program consulting experience includes grant writing for nonprofit organizati
 
 - **Instructor** — to lay the foundation for students' knowledge building for core concepts and to encourage students' skill-building
 - **Scholar** — to demonstrate extensive knowledge backed by theories that offer best-practice methodologies to achieve class goals and objectives
-- **Facilitator** — to engage students in the learning process and help them apply knowledge learned in class to fieldwork in their area of interest
-- **Mentor** — to help students apply knowledge learned in class to fieldwork in their area of interest
+- **Facilitator** — to engage students in the learning process and help them apply knowledge learned in the course to fieldwork in their area of interest
+- **Mentor** — to help students apply knowledge learned in the course to fieldwork in their area of interest
 
 ## Effective Teaching Environments
 

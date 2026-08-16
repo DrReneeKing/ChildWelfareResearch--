@@ -1,16 +1,16 @@
 # Syllabus
 
-> Built Day 3 (Builder Guide Module 03) — Track III revision. Adapted from the real, currently-taught Fall 2025 CUSW 415 syllabus; dates rolled forward to Fall 2026 per the verified CAU Academic Calendar 2026–2027. Check against your institution's syllabus policy checklist before publishing. **CRN and any meeting-time/modality change are placeholders — confirm against the registrar's Fall 2026 schedule.**
+> Built Day 3 (Builder Guide Module 03) — Track III revision. Adapted from the real, currently-taught Fall 2025 CUSW 415 syllabus; dates rolled forward to Fall 2026 per the verified CAU Academic Calendar 2026–2027. Check against your institution's syllabus policy checklist before publishing. **CRN (23933) and modality (asynchronous online, no required class meeting) are faculty-confirmed for Fall 2026 — reconcile against the registrar's official course schedule before publishing if it differs.**
 
 ## Course Details
 
 | CRN | Semester Hours | Course Section | Instructor | Meeting Days | Meeting Times | Meeting Location | Level |
 |---|---|---|---|---|---|---|---|
-| *TBD — confirm Fall 2026 CRN* | 3 | 01 | Dr. King | Wednesdays, bi-weekly after 8/19 | 10:50 am – 12:05 pm | Zoom | Undergraduate |
+| 23933 | 3 | 01 | Dr. King | Asynchronous — no required class meeting | N/A (asynchronous) | Online (Canvas) | Undergraduate |
 
 ## Instructor
 
-**Dr. Ivis Renee King** · Email: iking@cau.edu · Office: Thayer Hall, 3rd Floor, Room 317 · Phone: 404-880-8774 · Office Hours: Wednesday 1–3 pm via Zoom (link on Canvas)
+**Dr. Ivis Renee King** · Email: iking@cau.edu · Office: Thayer Hall, 3rd Floor, Room 317 · Phone: 404-880-8774 · Office Hours: Wednesday 1–3 pm via Zoom (link on Canvas) — optional; not a required class meeting
 
 *See [Meet Your Instructor](lms-pages/meet-your-instructor.md) for Dr. King's own introduction, teaching philosophy, and the CREDIT framework students can expect this semester.*
 
@@ -56,7 +56,7 @@ Students participating in the IncludED Book program should contact the CAU Books
 
 ## Course Delivery Format and Teaching/Learning Methods
 
-A variety of teaching methods are used, including synchronous and asynchronous sessions and guest speakers. In addition to traditional meetings, this course relies on online tools (Yellowdig, Zoom) for course communication, interaction, idea-sharing, questions, feedback, and shared experience.
+This course is delivered fully asynchronously online — there are no required synchronous class meetings. A variety of teaching methods are used, including recorded/guest content, readings, and interactive online activities. This course relies on online tools (Yellowdig, Canvas, and optional Zoom office hours) for course communication, interaction, idea-sharing, questions, feedback, and shared experience.
 
 ## Course Grading
 
@@ -64,11 +64,11 @@ A variety of teaching methods are used, including synchronous and asynchronous s
 
 | Component | % of Grade | Due |
 |---|---|---|
-| Attendance & Participation (Roll Call, bi-weekly Zoom) | 15% | Bi-weekly on Wednesdays after 8/19 |
-| Mandated Reporter Certificate | 10% | 8/26–8/27 |
-| Asynchronous Assignments (Netiquette, Attendance/Withdrawal Policy, BSW Handbook, First Day Activity, Yellowdig Learning Community, Ethical and Responsible Use of AI) | 10% | Assigned weekly |
-| Chapter Summary One-Pagers/Concept Maps | 15% | Assigned weekly |
-| Data Science Project (Activities #1–8, DS Methodology, Data Visualization, capstone) | 20% | Assigned weekly + capstone at finals |
+| Attendance & Participation (Weekly Asynchronous Engagement) | 15% | Weekly, due Sundays 11:59 pm |
+| Mandated Reporter Certificate | 10% | Sunday, 8/23/26, 11:59 pm |
+| Asynchronous Assignments (Netiquette, Attendance/Withdrawal Policy, BSW Handbook, First Day Activity, Yellowdig Learning Community, Ethical and Responsible Use of AI) | 10% | Weekly, due Sundays 11:59 pm |
+| Chapter Summary One-Pagers/Concept Maps | 15% | Weekly, due Sundays 11:59 pm |
+| Data Science Project (Activities #1–8, DS Methodology, Data Visualization, capstone) | 20% | Weekly, due Sundays 11:59 pm + capstone at finals |
 | Case Study (Mid-Term) | 15% | 10/2/26 |
 | Child Welfare Issues Paper and Presentation | 15% | TBD — Finals Schedule (finals week: 12/7–11/26) |
 | DSSWE Pre-Survey (Qualtrics) | 0% — required for participation | 9/11/26 |
@@ -78,7 +78,7 @@ A variety of teaching methods are used, including synchronous and asynchronous s
 
 **About the DSSWE Pre/Post Survey:** a required (ungraded) Qualtrics instrument administered by the NSF IUSE DSSWE grant team, shared across all DSSWE pilot courses (CUSW 301, 302, 361, 404, 415, 497) — not unique to this course. It measures self-reported data-science confidence, tool familiarity, and engagement preferences before and after the term, and asks about your data-science project topic both times. It's part of the grant's evaluation plan, not a course assignment graded on content — completing it fulfills the participation requirement. Link provided via Canvas/email each term.
 
-For this online class, weekly synchronous (Zoom) sessions count as Attendance and Participation. Students who miss the weekly Zoom session may view the recording and complete the corresponding assignment by the Friday of the week missed to receive attendance credit. Attendance percentage is calculated automatically in CANVAS and counts as one assignment grade; partial credit applies for partial attendance.
+For this fully asynchronous online class, weekly engagement — completing that week's required module activities, discussions, assignments, and assessments by the Sunday 11:59 pm deadline — counts as Attendance and Participation. Attendance percentage is calculated automatically in CANVAS based on completion of required weekly activities and counts as one assignment grade; partial credit applies for partial engagement.
 
 Students are encouraged to read the Student Handbook for the University's absence policy. Planned absences (interview, jury duty, university-sanctioned assemblies) require advance approval; unplanned emergencies require Dean of Students approval; medical absences require Health Center Director approval. The student is responsible for requesting an extension for missed work.
 
@@ -97,9 +97,9 @@ Students use **RStudio/Posit Cloud** and **Tableau** for the course's data-scien
 
 **Late Assignments:** Late acceptance is at the professor's discretion. Late submissions without an approved absence receive a minimum 13%–30% grade deduction.
 
-**Course Requirements:** Class participation includes weekly reading assignments, class discussion, Canvas online assignments, quizzes, group case studies, and group presentations. Laptops may be used for notes only, not other activities during class.
+**Course Requirements:** Class participation includes weekly reading assignments, asynchronous online discussion, Canvas online assignments, quizzes, group case studies, and group presentations.
 
-**Late Attendance and Absence:** Students are expected to attend regularly and on time, and to remain until the session officially ends. A pattern of late attendance, frequent absence, early departure, or excessive interruption is referred to the faculty advisor, then the BSW Program Director if it persists.
+**Late Attendance and Absence:** Students are expected to engage regularly in this asynchronous course by completing required module activities, discussions, assignments, and assessments by their posted deadlines. Students should monitor Canvas for posted deadlines and course announcements, and should communicate promptly with the instructor if circumstances may interfere with timely participation or completion of coursework. A pattern of late or incomplete engagement is referred to the faculty advisor, then the BSW Program Director if it persists.
 
 ## Academic Integrity / AI Use Policy
 

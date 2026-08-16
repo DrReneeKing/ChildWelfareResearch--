@@ -13,7 +13,7 @@ Discuss maltreatment of children from a historical perspective and describe the 
 ## Week 1 (8/19/26) — Course Orientation
 
 - Syllabus walkthrough: course objectives, grading structure, policies (academic integrity, disability accommodations, attendance)
-- Technology and tools overview: Canvas navigation, Zoom expectations, Yellowdig Learning Community setup, and the course-approved AI tool — [Using R for Child Welfare Research](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research) (a custom GPT students will use starting in Module 03 — nothing to do with it yet, just know it exists)
+- Technology and tools overview: Canvas navigation, optional Zoom office-hours overview, Yellowdig Learning Community setup, and the course-approved AI tool — [Using R for Child Welfare Research](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research) (a custom GPT students will use starting in Module 03 — nothing to do with it yet, just know it exists)
 - Introduction to the child welfare field: scope, historical context, key terminology students will use all semester
 - First-day housekeeping: Roll Call Attendance, Turnitin setup, Netiquette agreement, Withdrawal Policy acknowledgment
 - **DS Touchpoint (Week 1):** create a free RStudio/Posit Cloud account — setup only, no coding. *Maps to the Pre/Post-Survey's RStudio-environment-familiarity item, establishing the baseline before any instruction happens.* Bookmark the [R & RStudio Reference Guide](../resources/r-rstudio-reference-guide.html) now — it's the standing resource every DS Touchpoint points back to all semester.
@@ -36,7 +36,7 @@ Discuss maltreatment of children from a historical perspective and describe the 
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Mandated Reporter Certificate | 8/26/26 | 15% of course grade |
+| Mandated Reporter Certificate | Sunday, 8/23/26, 11:59 pm | 15% of course grade |
 | Yellowdig Learning Community (setup + participation) | Ongoing from Week 1 | Included in participation grade |
 | Roll Call Attendance | Ongoing | Included in attendance grade |
 | Netiquette / Withdrawal Policy acknowledgment | Week 1 | Required, ungraded |
@@ -45,12 +45,12 @@ Discuss maltreatment of children from a historical perspective and describe the 
 
 - [ ] Read the syllabus in full and note key deadlines
 - [ ] Confirm access to required textbooks (*Introduction to Child Welfare* and *R for Data Science*) via the IncludED Book program or CAU Bookstore
-- [ ] Complete Canvas/Yellowdig/Zoom technology setup
+- [ ] Complete Canvas/Yellowdig technology setup (Zoom is optional, for office hours only)
 - [ ] Complete the Mandated Reporter Certificate module and pass its assessment
 - [ ] Submit required Week 1 acknowledgments (Netiquette, Withdrawal Policy)
 - [ ] Complete the Child Neglect Data Activity (~15 minutes) and submit your state's neglect data + reflection
 - [ ] Try the mandated-reporter role-play with the course-approved AI tool before attempting the Mandated Reporter Certificate assessment
-- [ ] Review [Meet Your Instructor](../lms-pages/meet-your-instructor.md) before Week 1 synchronous session
+- [ ] Review [Meet Your Instructor](../lms-pages/meet-your-instructor.md) during Week 1
 
 ## Competency
 
