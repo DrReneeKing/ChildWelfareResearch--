@@ -27,7 +27,7 @@ Explain the role of evidence-based practice in child welfare decision-making; de
 - What is data science? Introduction to the AUC Data Science and Analytics Framework (six areas: Mathematics & Statistics, Programming, Modeling, Data Curation, Ethics, Communication)
 - **Certificate: Data Science 101** — first data-science credential of the semester
 - **DS Touchpoint (Week 7):** micro-demo of `install.packages()` and `library()` — loading a package, not yet using one. See [Packages](../resources/r-rstudio-reference-guide.html#packages) in the reference guide. *Maps to the Pre/Post-Survey's loading-packages knowledge-check item.*
-- **Assignment: Ethical and Responsible Use of Artificial Intelligence in Social Work** — the Ethics area of the Framework named above gets its first graded deliverable here; see `assessments/ai-ethics-assignment.md` for full instructions. Use the course-approved AI tool, [Using R for Child Welfare Research](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research) (a custom GPT built for this course), unless you have instructor approval to use a different one.
+- **Assignment: Ethical and Responsible Use of Artificial Intelligence in Social Work** — the Ethics area of the Framework named above gets its first graded deliverable here, building on the course-wide CWISE orientation and responsible-use foundation from Week 1; see `assessments/ai-ethics-assignment.md` for full instructions. Use CWISE — Child Welfare Inquiry, Scholarship & Evidence ([Using R for Child Welfare Research](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research)), unless you have instructor approval to use a different one.
 
 ## Readings
 

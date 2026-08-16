@@ -25,7 +25,7 @@ Describe the transition experience for youth aging out of care and the permanenc
 ## Week 18 (11/16/26, asynchronous) — DSSWE Modules 5–7 Continued
 
 - **Data Science Activities #5–#8:** selecting and filtering data; using `$`, `%in%`, `group_by()`, and `summarize()`; data visualization with ggplot2; organizing project files. See [tidyverse Core Verbs](../resources/r-rstudio-reference-guide.html#tidyverse) in the reference guide.
-- **AI touchpoint (Week 18):** once Activity #7's ggplot2 visualization is built, ask the course-approved AI tool to help describe or interpret it in plain language (e.g., a county-level caseload chart) — then check the AI's reading against what the visualization actually shows. A quick, practical rehearsal for the Module 03 AI Ethics assignment's accuracy-checking habit, now applied to your own data instead of a general topic.
+- **AI touchpoint (Week 18):** once Activity #7's ggplot2 visualization is built, ask CWISE to help describe or interpret it in plain language (e.g., a county-level caseload chart) — then check its reading against what the visualization actually shows. A quick, practical rehearsal for the Module 03 AI Ethics assignment's accuracy-checking habit, now applied to your own data instead of a general topic.
 
 ## Readings
 
@@ -46,7 +46,7 @@ Describe the transition experience for youth aging out of care and the permanenc
 - [ ] Complete both concept maps
 - [ ] Complete Data Science Activities #2–#4 — get your R project set up and data imported
 - [ ] Complete Data Science Activities #5–#8 — practice filtering, wrangling, and a first visualization
-- [ ] Try the AI touchpoint: have the course-approved AI tool describe your Activity #7 visualization, then check its reading against your actual chart
+- [ ] Try the AI touchpoint: have CWISE describe your Activity #7 visualization, then check its reading against your actual chart
 - [ ] If any RStudio/Posit setup issues surface, reach out to the instructor now — this is the densest hands-on stretch of the semester
 
 ## Competency
