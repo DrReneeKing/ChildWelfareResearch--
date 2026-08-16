@@ -36,7 +36,7 @@ Discuss maltreatment of children from a historical perspective and describe the 
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Mandated Reporter Certificate | Sunday, 8/23/26, 11:59 pm | 15% of course grade |
+| Mandated Reporter Certificate | Sunday, 8/23/26, 11:59 pm | 10% of course grade |
 | CWISE Orientation & Responsible Use Check | Wednesday, 8/26/26, 11:59 pm | Low-stakes, completion-based; not a new weighted grading category |
 | Yellowdig Learning Community (setup + participation) | Ongoing from Week 1 | Included in participation grade |
 | Roll Call Attendance | Ongoing | Included in attendance grade |

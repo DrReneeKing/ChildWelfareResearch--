@@ -1,6 +1,4 @@
-# Syllabus
-
-> Built Day 3 (Builder Guide Module 03) — Track III revision. Adapted from the real, currently-taught Fall 2025 CUSW 415 syllabus; dates rolled forward to Fall 2026 per the verified CAU Academic Calendar 2026–2027. Check against your institution's syllabus policy checklist before publishing. **CRN (23933) and modality (asynchronous online, no required class meeting) are faculty-confirmed for Fall 2026 — reconcile against the registrar's official course schedule before publishing if it differs.**
+# CUSW 415 — Issues in Child Welfare: Abuse
 
 ## Course Details
 
@@ -42,8 +40,10 @@ This course provides students with knowledge and information regarding how to as
 - Define, discuss, and distinguish the 4 different types of child maltreatment
 - Discuss the dynamics for working in child protection services
 
+The objectives above describe the child-welfare domain knowledge every student builds this semester. The Learning Outcomes below describe the data-science skills and applied reasoning integrated alongside that domain knowledge — the two together define what success in this course looks like.
+
 ## Learning Outcomes
-_(pulled from `course-toolkit/learning-outcomes-map.md`; public-safe summary — the DSSWE data-science layer integrated across all 8 modules per the AUC Data Science and Analytics Framework)_
+_(pulled from `course-toolkit/learning-outcomes-map.md`; public-safe summary — the DSSWE data-science layer (8 DSSWE curriculum modules, integrated across this course's 9 content modules) per the AUC Data Science and Analytics Framework)_
 
 Students will, in addition to the content objectives above: define data science and its child-welfare applications; identify and evaluate child welfare data sources (AFCARS, NCANDS); use RStudio/Posit and R (tidyverse) to wrangle and analyze child welfare data; build data visualizations (ggplot2) of child welfare trends; and apply ethical, bias-aware reasoning (NASW Code of Ethics) to data-driven child welfare practice — culminating in an independent capstone data-science project using real AFCARS foster care data. Full outcome-by-outcome mapping (assessment, AUC Framework area, EPAS competency) lives in `course-toolkit/learning-outcomes-map.md`.
 
@@ -66,15 +66,14 @@ This course is delivered fully asynchronously online — there are no required s
 |---|---|---|
 | Attendance & Participation (Weekly Asynchronous Engagement) | 15% | Weekly, due Sundays 11:59 pm |
 | Mandated Reporter Certificate | 10% | Sunday, 8/23/26, 11:59 pm |
+| CWISE Orientation & Responsible Use Check | 0% — required, completion-based | Wednesday, 8/26/26, 11:59 pm |
 | Asynchronous Assignments (Netiquette, Attendance/Withdrawal Policy, BSW Handbook, First Day Activity, Yellowdig Learning Community, Ethical and Responsible Use of AI) | 10% | Weekly, due Sundays 11:59 pm |
 | Chapter Summary One-Pagers/Concept Maps | 15% | Weekly, due Sundays 11:59 pm |
 | Data Science Project (Activities #1–8, DS Methodology, Data Visualization, capstone) | 20% | Weekly, due Sundays 11:59 pm + capstone at finals |
 | Case Study (Mid-Term) | 15% | 10/2/26 |
-| Child Welfare Issues Paper and Presentation | 15% | TBD — Finals Schedule (finals week: 12/7–11/26) |
+| Child Welfare Issues Paper and Presentation | 15% | TBD — Finals Schedule (finals week: 12/7/26–12/11/26) |
 | DSSWE Pre-Survey (Qualtrics) | 0% — required for participation | 9/11/26 |
 | DSSWE Post-Survey (Qualtrics) | 0% — required for participation | 12/9/26 (alongside capstone) |
-
-*(This table mirrors the Assignment Group weights currently configured in the live Canvas gradebook — CAU-415-91, course 45205 — since Canvas is what actually computes the final grade. The Case Study line was previously missing a real Canvas assignment group; a new "Case Study" group (15%) was created and the old combined "Issues Paper and Presentation" group (30%) was split evenly — 15% Case Study / 15% Issues Paper — with the "Case Study (Mid-Term)" assignment (100 pts, due 10/2/26, unpublished) added to the new group. That 15/15 split was a judgment call, not a value Canvas or the original syllabus specified — rebalance it in Canvas's Assignment Groups Weight dialog if a different ratio is intended.)*
 
 **About the DSSWE Pre/Post Survey:** a required (ungraded) Qualtrics instrument administered by the NSF IUSE DSSWE grant team, shared across all DSSWE pilot courses (CUSW 301, 302, 361, 404, 415, 497) — not unique to this course. It measures self-reported data-science confidence, tool familiarity, and engagement preferences before and after the term, and asks about your data-science project topic both times. It's part of the grant's evaluation plan, not a course assignment graded on content — completing it fulfills the participation requirement. Link provided via Canvas/email each term.
 
