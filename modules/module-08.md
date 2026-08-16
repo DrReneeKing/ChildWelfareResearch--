@@ -14,7 +14,7 @@ Describe the processes and family dynamics involved in adoption and legal guardi
 
 - Adoption and legal guardianship as permanency outcomes: legal processes, family dynamics, and post-permanency support needs
 - **DSSWE Module 7 — Data Visualization:** applying ggplot2 skills from Module 07 to build polished, presentation-ready visualizations. Reference: [tidyverse Core Verbs](../resources/r-rstudio-reference-guide.html#tidyverse) in the reference guide.
-- **Certificate: Data Visualization with R**
+- **Data Visualization with R readiness area:** documented as part of the Module 03 [Data Science Readiness Check](../assessments/data-science-readiness-check.md), completed earlier in the semester — not a separate graded requirement here. Completion of a certificate is not itself mastery, and equivalent prior learning may have been accepted by faculty in place of the default resource.
 
 ## Readings
 
@@ -26,12 +26,11 @@ Describe the processes and family dynamics involved in adoption and legal guardi
 | Assignment | Due | Worth |
 |---|---|---|
 | Concept Map: Adoption and Guardianship | ~11/18/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
-| Certificate: Data Visualization with R | 11/19/26 | Part of Chapter Summaries/Concept Maps + Data Science Project (20% combined) |
 
 ## Checklist
 
 - [ ] Complete the adoption/guardianship concept map
-- [ ] Earn the Data Visualization with R certificate
+- [ ] Data Visualization with R readiness: already addressed via the Module 03 Data Science Readiness Check — no new action needed here
 - [ ] Have at least one clean visualization of your capstone dataset ready before Thanksgiving break — momentum matters going into the final stretch
 
 ## Competency

@@ -27,7 +27,7 @@ Apply trauma-informed principles to child welfare practice; explain the legal re
 
 - Sources of data relevant to child welfare (AFCARS, NCANDS, agency administrative data)
 - Types of data: quantitative vs. qualitative, structured vs. unstructured
-- **Certificate: Data Science Methodology**
+- **Data Science Methodology readiness area:** documented as part of the Module 03 [Data Science Readiness Check](../assessments/data-science-readiness-check.md), completed earlier in the semester — not a separate graded requirement here. Completion of a certificate is not itself mastery, and equivalent prior learning may have been accepted by faculty in place of the default resource.
 
 ## Readings
 
@@ -41,14 +41,13 @@ Apply trauma-informed principles to child welfare practice; explain the legal re
 |---|---|---|
 | Data Science Activity #1 (Research Topic, Questions, Variables) | 10/28/26 | Part of Data Science Project (20% combined) |
 | Concept Map: Trauma-Informed Approaches / Legal Response / Family Rights | ~10/30/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
-| Certificate: Data Science Methodology | 11/4/26 | Part of Chapter Summaries/Concept Maps + Data Science Project (20% combined) |
 
 ## Checklist
 
 - [ ] Complete Data Science Activity #1 — commit to a research topic for the capstone
 - [ ] Complete the trauma-informed/legal response concept map
 - [ ] Re-read your own Case Study submission and check its foster-care/disposition answers against the *Kenny A.* practice standards revisited this week
-- [ ] Earn the Data Science Methodology certificate
+- [ ] Data Science Methodology readiness: already addressed via the Module 03 Data Science Readiness Check — no new action needed here
 - [ ] Review `resources/datasets.md` to understand what data is available for the capstone
 
 ## Competency

@@ -25,7 +25,7 @@ Explain the role of evidence-based practice in child welfare decision-making; de
 ## Week 7 (9/23/26, asynchronous) — DSSWE Module 1: Introduction to Data Science
 
 - What is data science? Introduction to the AUC Data Science and Analytics Framework (six areas: Mathematics & Statistics, Programming, Modeling, Data Curation, Ethics, Communication)
-- **Certificate: Data Science 101** — first data-science credential of the semester
+- **Data Science Readiness Check due this week** — complete the [Data Science Readiness — Evidence of Completion & RStudio Readiness Check](../assessments/data-science-readiness-check.md), covering all four readiness areas (including Data Science 101) plus the RStudio environment diagnostic. Completion-based, 0% of course grade — not a graded certificate requirement, and prior equivalent learning may count instead of repeating a default resource.
 - **DS Touchpoint (Week 7):** micro-demo of `install.packages()` and `library()` — loading a package, not yet using one. See [Packages](../resources/r-rstudio-reference-guide.html#packages) in the reference guide. *Maps to the Pre/Post-Survey's loading-packages knowledge-check item.*
 - **Assignment: Ethical and Responsible Use of Artificial Intelligence in Social Work** — the Ethics area of the Framework named above gets its first graded deliverable here, building on the course-wide CWISE orientation and responsible-use foundation from Week 1; see `assessments/ai-ethics-assignment.md` for full instructions. Use CWISE — Child Welfare Inquiry, Scholarship & Evidence ([Using R for Child Welfare Research](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research)), unless you have instructor approval to use a different one.
 
@@ -41,7 +41,7 @@ Explain the role of evidence-based practice in child welfare decision-making; de
 | Concept Map: Ch. 3 (Evidence-Based Practice in Child Welfare) | ~9/16/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | **DSSWE Pre-Survey** (Qualtrics) | 9/11/26 | 0% — required for participation |
 | Data Science Project overview activity | 9/16/26 | Part of Data Science Project component |
-| Certificate: Data Science 101 | 9/23/26 | Part of Chapter Summaries/Concept Maps + Data Science Project (20% combined) |
+| Data Science Readiness Check | 9/23/26 | 0% — completion-based, not weighted into another category |
 | Ethical and Responsible Use of AI in Social Work | 9/23/26 | 20 pts — Part of Asynchronous Assignments (10%) |
 
 ## Checklist
@@ -49,7 +49,7 @@ Explain the role of evidence-based practice in child welfare decision-making; de
 - [ ] Complete the DSSWE Pre-Survey (~15 minutes; required, ungraded)
 - [ ] Complete the Ch. 3 concept map
 - [ ] Review the Data Science Project overview
-- [ ] Earn the Data Science 101 certificate
+- [ ] Complete the Data Science Readiness Check (covers Data Science 101 and the RStudio environment diagnostic)
 - [ ] Complete the Ethical and Responsible Use of AI in Social Work assignment (~2&ndash;3 hours; see `assessments/ai-ethics-assignment.md`)
 - [ ] Confirm RStudio/Posit Cloud access from Module 01 is still working
 

@@ -12,7 +12,7 @@
 | 9/4/26 | Multisystem Approach to Child Welfare Services *(Kenny A. v. Perdue consent decree introduced)* | Data Science Student Influencer Cohort |
 | 9/11/26 | Evidence-Based Practice in Child Welfare | **DSSWE Pre-Survey** (Qualtrics; formerly listed as "Course Presurvey" — 0 pts, required) |
 | 9/16/26 | *(asynchronous)* | Data Science Project: Making Sense of the Numbers — overview; DS Touchpoint: setting a working directory |
-| 9/23/26 | *(asynchronous)* | **DSSWE Module 1 — Introduction to Data Science:** Certificate: Data Science 101; DS Touchpoint: loading a package (`install.packages()`/`library()`); **Ethical and Responsible Use of AI in Social Work** (20 pts, Asynchronous Assignments) |
+| 9/23/26 | *(asynchronous)* | **DSSWE Module 1 — Introduction to Data Science:** Data Science Readiness Check (0%, completion-based); DS Touchpoint: loading a package (`install.packages()`/`library()`); **Ethical and Responsible Use of AI in Social Work** (20 pts, Asynchronous Assignments) |
 | 9/25/26 | Multidimensional Engagement of Families; The Neglect of Children (Case Study) | DS Touchpoint: tidyverse orientation (no coding) |
 | 10/2/26 | Domestic Children of Color in Child Welfare; The Physical Abuse of Children | DS Touchpoint: EDA framing (no coding) |
 | 10/9/26 | Native Children and Families; The Sexual Abuse of Children | DS Touchpoint: Tableau beginner tour (no coding) |
@@ -20,11 +20,11 @@
 | 10/23/26 | Victims of Human Trafficking; Intervention: Reporting, Investigation, Case Management | DS Touchpoint: explore one real AFCARS variable, brief reflection |
 | 10/28/26 | *(asynchronous)* | **DSSWE Module 1:** One Pager: Introduction to Data Science; Data Science Activity #1 — Research Topic, Research Questions, and Variables |
 | 10/30/26 | Trauma-Informed Approaches; The Legal Response to Child Abuse and Neglect; The Family: Roles, Responsibilities, and Rights *(Kenny A. v. Perdue revisited in depth)* | DS Touchpoint: map a research variable to an NCANDS/AFCARS field |
-| 11/4/26 | *(asynchronous)* | **DSSWE Module 2 — Sources and Types of Data:** Certificate: Data Science Methodology |
+| 11/4/26 | *(asynchronous)* | **DSSWE Module 2 — Sources and Types of Data** |
 | 11/6/26 | Aging Out: Transitioning Youth to Adulthood; Treatment: Physical Abuse and Neglect | — |
 | 11/13/26 | Kinship Foster Care; Permanency Planning; Foster and Adoptive Parents | **DSSWE Modules 3–5 (Tools / R Basics / Wrangling):** Data Science Activities #2–#4 — Creating a Data Science Project in R using Child Welfare data; Annotating R Script Code; Importing Data into RStudio |
 | 11/16/26 | *(asynchronous)* | **DSSWE Modules 5–7 (Wrangling / Analysis / Visualization):** Data Science Activities #5–#8 — Selecting & Filtering Data; `$`, `%in%`, `group_by()`, `summarize()`; Data Visualization with ggplot2; Organizing Project Files |
-| 11/18/26 | Families Formed Through Adoption and Guardianship | **DSSWE Module 7 — Data Visualization:** Certificate: Data Visualization with R |
+| 11/18/26 | Families Formed Through Adoption and Guardianship | **DSSWE Module 7 — Data Visualization** |
 | 11/30/26 | Children with Mental Health Needs in Child Welfare | — |
 | 12/2/26 | Crossover Youth: Child Welfare and Juvenile Justice | — |
 | 12/9/26 | *(finals week)* | **DSSWE Module 8 — Ethics, Competencies, and Professional Development:** Incorporating Data Science in Social Work — "Making Sense of the Numbers" (capstone, uses AFCARS data per NDACAN Terms of Use on file); **DSSWE Post-Survey** (Qualtrics; 0 pts, required) due alongside the capstone |
@@ -40,3 +40,4 @@
 - This schedule reflects **weekly asynchronous content windows** (topic dates below mark when each week's content and deadlines open, not a required class meeting) with **data-science activities assigned asynchronously alongside** — the two tracks run in parallel rather than data science displacing content time.
 - Full grading weights, rubrics, and point values live in `course-toolkit/` (private), not here — see `learning-outcomes-map.md` for the outcome-to-assessment mapping this schedule is built from.
 - **CRN:** 23933 (confirmed). **Modality:** Asynchronous online — no required synchronous class meeting; optional Zoom office hours only (see `syllabus.md`).
+- **Data Science Readiness Check (Batch 2E, 2026-08-16):** the four data-science readiness areas (Data Science 101, Data Science Methodology, Data Visualization with R, Data Science with R) are now documented in one place — the Module 03 Data Science Readiness Check, due 9/23/26 — rather than as four separate "Certificate:" line items spread across 9/23/26, 11/4/26, and 11/18/26. The 11/4/26 and 11/18/26 rows above no longer show a certificate line for this reason; the underlying DSSWE content at those dates is unchanged.
