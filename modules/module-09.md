@@ -39,7 +39,7 @@ Describe the intersection of mental health needs and child welfare involvement, 
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Mental Health Needs / Crossover Youth | ~11/30–12/2/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Mental Health Needs / Crossover Youth | ~11/30–12/2/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | Capstone: "Making Sense of the Numbers" (Module 8) | 12/9/26 | Part of Data Science Project (20% combined) |
 | **DSSWE Post-Survey** (Qualtrics) | 12/9/26 | 0% — required for participation |
 | Child Welfare Issues Paper and Presentation | Finals week (TBD exact date) | 25% of course grade |

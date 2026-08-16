@@ -36,8 +36,8 @@ Describe the transition experience for youth aging out of care and the permanenc
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Aging Out / Treatment | ~11/6/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
-| Concept Map: Kinship Foster Care / Permanency Planning | ~11/13/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Aging Out / Treatment | ~11/6/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
+| Concept Map: Kinship Foster Care / Permanency Planning | ~11/13/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | Data Science Activities #2–#4 (RStudio project setup, R script, data import) | 11/13/26 | Part of Data Science Project (20% combined) |
 | Data Science Activities #5–#8 (filtering, wrangling, visualization, file organization) | 11/16/26 | Part of Data Science Project (20% combined) |
 

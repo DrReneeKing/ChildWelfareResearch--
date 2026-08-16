@@ -36,15 +36,36 @@ Describe the distinct child welfare experiences and systemic barriers facing Nat
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Native Children and Families / Sexual Abuse | ~10/9/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
-| Concept Map: Immigrant Children and Families / Psychological Maltreatment | ~10/16/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
-| Concept Map: Human Trafficking / Intervention Process | ~10/23/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Native Children and Families / Sexual Abuse | ~10/9/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
+| Concept Map: Immigrant Children and Families / Psychological Maltreatment | ~10/16/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
+| Concept Map: Human Trafficking / Intervention Process | ~10/23/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
+| Module 5 Knowledge Check | Sunday, 10/25/26, 11:59 p.m. | Part of Chapter Summaries/Concept Maps (15% combined) |
+
+## Module 5 Knowledge Check
+
+A brief, low-stakes check — not a full quiz — to help you connect and correctly distinguish what you've learned across this module's four population-specific topics: Native/ICWA, immigrant families, human trafficking, and psychological maltreatment. Each population has its own distinct legal or practice framework; the point of this check is making sure those distinctions stayed distinct rather than blurring together. Estimated time: 10–15 minutes.
+
+1. *(Scenario)* A Native child is removed from their home and a placement decision needs to be made. What federal law specifically governs placement preferences and tribal involvement in this case?
+2. *(Multiple choice)* A caseworker is engaging an immigrant family where a parent's immigration status is uncertain. Which of the following best reflects culturally responsive practice, per this module?
+   - (a) Proceed exactly as with any other family, since immigration status is not part of engagement
+   - (b) Attend to language access and immigration-status concerns as part of culturally responsive engagement
+   - (c) Refer immigration-status questions to law enforcement before continuing casework
+   - (d) Avoid discussing immigration status at all to prevent discomfort
+3. *(Scenario)* A report identifies a youth as a possible trafficking victim. What is the correct first step in the intervention process described this module?
+4. *(Recall)* According to this module, why is psychological maltreatment often more difficult to recognize than physical abuse?
+5. *(Matching)* Match each population/topic to the concept most central to this module's discussion of it:
+   - 1. Native children and families · 2. Immigrant families · 3. Trafficking victims · 4. Psychological maltreatment
+   - A. The Indian Child Welfare Act (ICWA) · B. Culturally responsive engagement around immigration status · C. A structured intervention process (reporting → investigation → case management) · D. Often invisible compared to physical indicators of abuse
+6. *(Short answer, 2–3 sentences)* Why does treating Native, immigrant, trafficking, and psychological-maltreatment cases with the same generic response risk missing what each population specifically needs?
+
+Answer key and feedback are delivered through the Canvas quiz tool at the time this check is assigned — this page describes the check's content and purpose, not its live delivery mechanism.
 
 ## Checklist
 
 - [ ] Complete all three concept maps
 - [ ] Review Module 01's mandated reporting content before the Week 12 session — it connects directly to the intervention process discussion
 - [ ] Begin thinking about a topic for the Child Welfare Issues Paper (due at finals) — this module's population-specific content is a common source of topics
+- [ ] Complete the Module 5 Knowledge Check (~10–15 minutes) by Sunday, 10/25/26, 11:59 p.m.
 
 ## Competency
 

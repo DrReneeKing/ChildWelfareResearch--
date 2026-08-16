@@ -38,7 +38,7 @@ Explain the role of evidence-based practice in child welfare decision-making; de
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Ch. 3 (Evidence-Based Practice in Child Welfare) | ~9/16/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Ch. 3 (Evidence-Based Practice in Child Welfare) | ~9/16/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | **DSSWE Pre-Survey** (Qualtrics) | 9/11/26 | 0% — required for participation |
 | Data Science Project overview activity | 9/16/26 | Part of Data Science Project component |
 | Certificate: Data Science 101 | 9/23/26 | Part of Chapter Summaries/Concept Maps + Data Science Project (20% combined) |

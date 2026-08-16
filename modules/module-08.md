@@ -25,7 +25,7 @@ Describe the processes and family dynamics involved in adoption and legal guardi
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Adoption and Guardianship | ~11/18/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Adoption and Guardianship | ~11/18/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | Certificate: Data Visualization with R | 11/19/26 | Part of Chapter Summaries/Concept Maps + Data Science Project (20% combined) |
 
 ## Checklist

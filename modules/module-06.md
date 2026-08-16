@@ -40,7 +40,7 @@ Apply trauma-informed principles to child welfare practice; explain the legal re
 | Assignment | Due | Worth |
 |---|---|---|
 | Data Science Activity #1 (Research Topic, Questions, Variables) | 10/28/26 | Part of Data Science Project (20% combined) |
-| Concept Map: Trauma-Informed Approaches / Legal Response / Family Rights | ~10/30/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Trauma-Informed Approaches / Legal Response / Family Rights | ~10/30/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | Certificate: Data Science Methodology | 11/4/26 | Part of Chapter Summaries/Concept Maps + Data Science Project (20% combined) |
 
 ## Checklist

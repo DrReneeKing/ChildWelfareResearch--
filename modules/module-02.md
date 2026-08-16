@@ -33,8 +33,8 @@ Discuss maltreatment of children from a historical perspective; explain the mult
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Child Maltreatment | 8/28/26 | Part of Chapter Summaries/Concept Maps (20% combined, see `syllabus.md`) |
-| Concept Map: Ch. 1 (Overview of Child Welfare History, Policies, and Practices) | ~9/2/26 | Part of Chapter Summaries/Concept Maps |
+| Concept Map: Child Maltreatment | 8/28/26 | Part of Chapter Summaries/Concept Maps (15% combined, see `syllabus.md`) |
+| Concept Map: Ch. 1 (Overview of Child Welfare History, Policies, and Practices) | ~9/2/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | Data Science Student Influencer Cohort activity | 9/4/26 | Asynchronous activity, per `schedule.md` |
 
 ## Checklist

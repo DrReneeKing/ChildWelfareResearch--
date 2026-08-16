@@ -32,8 +32,8 @@ Apply multidimensional engagement strategies with families in child welfare sett
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Multidimensional Engagement + Neglect Case Study | ~9/25/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
-| Concept Map: Domestic Children of Color / Physical Abuse | ~10/2/26 | Part of Chapter Summaries/Concept Maps (20% combined) |
+| Concept Map: Multidimensional Engagement + Neglect Case Study | ~9/25/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
+| Concept Map: Domestic Children of Color / Physical Abuse | ~10/2/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | Case Study (Mid-Term) — begins drawing on this module's content | 10/2/26 | 15% of course grade |
 
 ## Checklist
