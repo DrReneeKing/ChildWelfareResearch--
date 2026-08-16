@@ -13,7 +13,7 @@ Discuss maltreatment of children from a historical perspective and describe the 
 ## Week 1 (8/19/26) — Course Orientation
 
 - Syllabus walkthrough: course objectives, grading structure, policies (academic integrity, disability accommodations, attendance)
-- Technology and tools overview: Canvas navigation, optional Zoom office-hours overview, Yellowdig Learning Community setup, and **CWISE — Child Welfare Inquiry, Scholarship & Evidence**, your instructor-approved AI tutor and coach for this course ([link](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research)) — available to you starting today, across every assignment and learning activity this semester, not just later modules. A dedicated CWISE orientation activity is coming soon to help you get the most out of it responsibly; for now, know that it exists and that you're welcome to start using it.
+- Technology and tools overview: Canvas navigation, optional Zoom office-hours overview, Yellowdig Learning Community setup, and **CWISE — Child Welfare Inquiry, Scholarship & Evidence**, your instructor-approved AI tutor and coach for this course ([link](https://chatgpt.com/g/g-6756c658ff388191bffe594efd98e161-using-r-for-child-welfare-research)) — available to you starting today, across every assignment and learning activity this semester, not just later modules. Work through the [Working With CWISE](../lms-pages/working-with-cwise.md) lesson (slides: [companion](../lms-pages/working-with-cwise-slides.md)) this week, then complete the [CWISE Orientation & Responsible Use Check](../assessments/cwise-orientation-check.md), due **Wednesday, 8/26/26, 11:59 pm** — an intentional exception to the usual Sunday weekly-engagement standard, timed to land alongside this week's other orientation tasks.
 - Introduction to the child welfare field: scope, historical context, key terminology students will use all semester
 - First-day housekeeping: Roll Call Attendance, Turnitin setup, Netiquette agreement, Withdrawal Policy acknowledgment
 - **DS Touchpoint (Week 1):** create a free RStudio/Posit Cloud account — setup only, no coding. *Maps to the Pre/Post-Survey's RStudio-environment-familiarity item, establishing the baseline before any instruction happens.* Bookmark the [R & RStudio Reference Guide](../resources/r-rstudio-reference-guide.html) now — it's the standing resource every DS Touchpoint points back to all semester.
@@ -37,9 +37,12 @@ Discuss maltreatment of children from a historical perspective and describe the 
 | Assignment | Due | Worth |
 |---|---|---|
 | Mandated Reporter Certificate | Sunday, 8/23/26, 11:59 pm | 15% of course grade |
+| CWISE Orientation & Responsible Use Check | Wednesday, 8/26/26, 11:59 pm | Low-stakes, completion-based; not a new weighted grading category |
 | Yellowdig Learning Community (setup + participation) | Ongoing from Week 1 | Included in participation grade |
 | Roll Call Attendance | Ongoing | Included in attendance grade |
 | Netiquette / Withdrawal Policy acknowledgment | Week 1 | Required, ungraded |
+
+*The CWISE Orientation & Responsible Use Check is proposed as early asynchronous academic-engagement evidence, pending administrative verification of CAU/BANNER/Roll Call sufficiency — it does not by itself confirm institutional attendance. The Mandated Reporter Certificate remains an additional, corroborating piece of early-engagement evidence.*
 
 ## Checklist
 
@@ -50,6 +53,7 @@ Discuss maltreatment of children from a historical perspective and describe the 
 - [ ] Submit required Week 1 acknowledgments (Netiquette, Withdrawal Policy)
 - [ ] Complete the Child Neglect Data Activity (~15 minutes) and submit your state's neglect data + reflection
 - [ ] Try the mandated-reporter role-play with CWISE before attempting the Mandated Reporter Certificate assessment
+- [ ] Work through the [Working With CWISE](../lms-pages/working-with-cwise.md) lesson and complete the [CWISE Orientation & Responsible Use Check](../assessments/cwise-orientation-check.md) by Wednesday, 8/26/26, 11:59 pm
 - [ ] Review [Meet Your Instructor](../lms-pages/meet-your-instructor.md) during Week 1
 
 ## Competency
