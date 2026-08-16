@@ -1,6 +1,6 @@
 # Ethical and Responsible Use of Artificial Intelligence in Social Work
 
-**Canvas assignment:** Individual Reflection and AI Documentation · 20 pts · Asynchronous Assignments group (10% of course grade) · Due 9/23/26 (Module 03, Week 7, alongside DSSWE Module 1 / Certificate: Data Science 101)
+**Canvas assignment:** Individual Reflection and AI Documentation · 20 pts · Asynchronous Assignments group (10% of course grade) · Due 9/23/26 (Module 03, Week 7, alongside DSSWE Module 1 / Data Science Readiness Check)
 **Estimated time:** 2–3 hours
 **Framework tie-in:** this is the course's first graded touchpoint on the **Ethics** area of the AUC Data Science and Analytics Framework — named for the first time this same week, when DSSWE Module 1 introduces all six areas (Mathematics & Statistics, Programming, Modeling, Data Curation, Ethics, Communication). Revisited at the Module 09 capstone.
 
