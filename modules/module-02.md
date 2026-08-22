@@ -1,6 +1,6 @@
 # Module 02: Understanding the Child Welfare System
 
-**Weeks:** 3–4 (Wed 8/28/26 & Fri 9/4/26)
+**Weeks:** 3–4 (Fri 8/28/26 & Fri 9/4/26)
 
 ## Overview
 

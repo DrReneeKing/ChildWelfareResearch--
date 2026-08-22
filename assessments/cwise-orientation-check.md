@@ -7,7 +7,7 @@
 
 This activity orients you to CWISE — your instructor-approved AI tutor and coach for CUSW 415 — and gives you low-stakes practice with prompting, verification, scholarly source use, and responsible AI behavior before you need these habits for graded work.
 
-*Proposed academic-engagement evidence, pending administrative verification: this activity is proposed as an early piece of asynchronous academic-engagement evidence for CUSW 415. It has not been confirmed sufficient on its own to satisfy CAU/BANNER/Roll Call institutional attendance requirements. The Mandated Reporter Certificate (due Sunday, 8/23/26) remains an additional, corroborating piece of early-engagement evidence — this activity does not replace it.*
+This activity is **required and completion-based**, not weighted into an existing grading category and not creating a new one. Completion is recorded in Canvas when you submit the template below with all 11 items addressed. It is separate from — and does not replace — the Mandated Reporter Certificate (due Sunday, 8/23/26), your first graded assignment.
 
 ## Before You Start
 

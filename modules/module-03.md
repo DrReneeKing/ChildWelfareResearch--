@@ -1,6 +1,6 @@
 # Module 03: Evidence-Based Practice & the Data Science Launch
 
-**Weeks:** 5–7 (Wed 9/11/26, Fri 9/16/26 async, Wed 9/23/26 async)
+**Weeks:** 5–7 (Fri 9/11/26, Wed 9/16/26 async, Wed 9/23/26 async)
 
 ## Overview
 
@@ -38,7 +38,7 @@ Explain the role of evidence-based practice in child welfare decision-making; de
 
 | Assignment | Due | Worth |
 |---|---|---|
-| Concept Map: Ch. 3 (Evidence-Based Practice in Child Welfare) | ~9/16/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
+| Concept Map: Ch. 3 (Evidence-Based Practice in Child Welfare) | 9/16/26 | Part of Chapter Summaries/Concept Maps (15% combined) |
 | **DSSWE Pre-Survey** (Qualtrics) | 9/11/26 | 0% — required for participation |
 | Data Science Project overview activity | 9/16/26 | Part of Data Science Project component |
 | Data Science Readiness Check | 9/23/26 | 0% — completion-based, not weighted into another category |
