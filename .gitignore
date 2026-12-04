@@ -3,3 +3,10 @@ _site/
 .jekyll-cache/
 .sass-cache/
 .Rhistory
+
+# Student records / grant administration — never belongs in the PUBLIC repo.
+# See CUSW 415 Restart Report, Batch 1 (2026-12-04): these file types were
+# found untracked in resources/ and relocated to the PRIVATE repo.
+resources/*roster*
+resources/AwardeeList.txt
+resources/CoPI*
